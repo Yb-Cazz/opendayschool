@@ -1,0 +1,33 @@
+/*---------------------
+Contact Section
+-----------------------*/
+
+.contact:last-child .contact-step:after {
+display: none;
+}
+
+.contact-step {
+position: relative;
+text-align: center;
+padding: 35px;
+margin-top: 30px;
+-webkit-box-shadow: 0 14px 43px rgba(33, 54, 61, 0.15);
+        box-shadow: 0 14px 43px rgba(33, 54, 61, 0.15);
+}
+
+.contact-step .contact-icon {
+height: 55px;
+margin-bottom: 30px;
+padding-top: 5px;
+}
+.contact-step .contact-icon i{
+    font-size: 40px;
+}
+
+.contact-step h4 {
+margin-bottom: 15px;
+}
+
+.contact-step p {
+margin-bottom: 0;
+}

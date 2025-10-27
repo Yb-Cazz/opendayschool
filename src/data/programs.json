@@ -1,0 +1,28 @@
+{
+    "programs": [
+        {
+            "name": "Creche",
+            "short": "Welcome to Open Day Academy's Creche Program, where we provide a nurturing environment for infants and toddlers aged 6 weeks to 18 months.",
+            "long": "Welcome to Open Day Academy's Creche Program, where we provide a nurturing environment for infants and toddlers aged 6 weeks to 18 months. Our experienced caregivers prioritize safety, comfort, and early development, ensuring that each child receives personalized attention and care. Through interactive activities and gentle guidance, we support your child's cognitive, emotional, and physical growth during these foundational years.",
+            "id": 1
+        },
+        {
+            "name": "Kindergarten",
+            "short": "At Open Day Academy, our Kindergarten Program is designed to spark curiosity, creativity, and a love for learning in children aged 18 months to 3 years.",
+            "long": "At Open Day Academy, our Kindergarten Program is designed to spark curiosity, creativity, and a love for learning in children aged 18 months to 3 years. Through engaging activities, age-appropriate challenges, and social interaction, we cultivate a stimulating environment where children can explore, experiment, and develop essential skills. Our dedicated educators foster independence, social skills, and a sense of community, laying the groundwork for a successful transition to formal schooling.",
+            "id": 2
+        },
+        {
+            "name": "Nursery",
+            "short": "In our Nursery Program at Open Day Academy, we provide a supportive and enriching environment for children aged 3 to 4 years, preparing them for the exciting journey of primary education.",
+            "long": "In our Nursery Program at Open Day Academy, we provide a supportive and enriching environment for children aged 3 to 4 years, preparing them for the exciting journey of primary education. Our curriculum blends structured learning with hands-on experiences, promoting language development, mathematical concepts, creative expression, and social-emotional skills. With a focus on individualized learning and holistic development, we empower each child to thrive academically, socially, and emotionally as they embark on their educational journey.",
+            "id": 3
+        },
+        {
+            "name": "Primary",
+            "short": "Welcome to Open Day Academy's Primary Program, where we ignite a passion for learning and lay the foundation for academic success in children aged 4 to 11 years.",
+            "long": "Welcome to Open Day Academy's Primary Program, where we ignite a passion for learning and lay the foundation for academic success in children aged 4 to 11 years. Our comprehensive curriculum integrates core subjects with experiential learning, critical thinking, and character development, empowering students to become confident, independent learners and responsible global citizens. With a focus on academic excellence, creativity, and holistic growth, we nurture each child's unique talents and abilities, preparing them for future success in school and beyond.",
+            "id": 4
+        }
+    ]
+}

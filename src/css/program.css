@@ -1,0 +1,33 @@
+/*---------------------
+program Section
+-----------------------*/
+
+.programs-section .container {
+margin-bottom: -45px;
+}
+
+.program {
+margin-bottom: 45px;
+}
+
+.program i {
+font-size: 48px;
+float: left;
+padding-top: 10px;
+}
+
+.program .program-content {
+padding-left: 70px;
+}
+
+.program .program-content h4 {
+margin-bottom: 15px;
+}
+
+.program .readmore {
+text-decoration: underline;
+line-height: 1.2;
+}
+.program .readmore:hover{
+    color: white;
+}

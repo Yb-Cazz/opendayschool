@@ -1,0 +1,87 @@
+/*---------------------
+Hero Section
+-----------------------*/
+
+.hero-section {
+height: 900px;
+padding-top: 150px;
+display: block;
+background: linear-gradient(to top, rgba(0, 0, 0, 0.3)50%, rgba(0, 0, 0, 0.3)50%), url('../asset/panel.jpg');
+background-size: cover;
+background-color: #f3f7f9;
+background-position: right top;
+background-repeat: no-repeat;
+position: relative;
+overflow: hidden;
+}
+
+.hero-section .laptop-image {
+width: 670px;
+max-width: none;
+position: relative;
+left: 80px;
+}
+
+.hero-text {
+padding-top: 60px;
+}
+
+.hero-text h2 {
+color: #13428d;
+font-size: 50px;
+margin-bottom: 35px;
+}
+
+.hero-text h2 span {
+font-size: 70px;
+color: #16d0c5;
+}
+
+.hero-text h4 {
+color: white;
+font-size: 22px;
+}
+
+.hero-subscribe-from {
+margin-top: 50px;
+display: block;
+}
+.hero-subscribe-from .site-btn a{
+    color: white;
+    text-decoration: none;
+}
+
+@media (max-width: 1425px) {
+    .hero-section {
+        background-position: right 30% top;
+    }    
+}
+
+@media only screen and (min-width: 992px) and (max-width: 1199px) {
+    .hero-section {
+        background-position: right 23% top;
+    }
+}
+
+@media only screen and (min-width: 768px) and (max-width: 991px) {
+    .hero-section {
+        background-position: right 25% top;
+        height: 730px;
+        padding-top: 160px;
+    }
+    .hero-text h2 {
+        font-size: 45px;
+    }
+}
+
+@media only screen and (max-width: 767px) {
+    .hero-text h2 {
+        font-size: 40px;
+    }
+    .hero-section {
+        height: auto;
+        padding-bottom: 100px;
+        padding-top: 160px;
+        background-position: right 50% top;
+    }
+}

@@ -1,0 +1,25 @@
+{
+    "memberData": [
+        {
+            "name": "Gregory Onyekpe",
+            "position": "Chairman/Proprietor",
+            "description": "Gregory Onyekpe is the founder of our Prestigous school. He served in the banking industry for over two decades in key managerial positions. He is an experienced administrator and an educationist. He holds a BSC(Nig) MBA.",
+            "image": "member/1.jpg",
+            "id": 1
+        },
+        {
+            "name": "Godwin Ukadike",
+            "position": "Administrator",
+            "description": "Jackson Nash is a full-time faculty member of the Marketing and Behavioural Science     Division at the Sauder School of Business at UBC. He leads the Entrepreneurship Group, in the undergraduate and graduate programs, teaching actively in both of these.",
+            "image": "member/2.jpg",
+            "id": 2
+        },
+        {
+            "name": "Patricia Onyekpe",
+            "position": "Business Development",
+            "description": "Jackson Nash is a full-time faculty member of the Marketing and Behavioural Science     Division at the Sauder School of Business at UBC. He leads the Entrepreneurship Group, in the undergraduate and graduate programs, teaching actively in both of these.",
+            "image": "member/3.jpg",
+            "id": 3
+        }
+    ]
+}

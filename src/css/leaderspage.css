@@ -1,0 +1,63 @@
+/*---------------------
+Leaderspage Section
+-----------------------*/
+
+
+.leaderspage-section .container {
+position: relative;
+}
+
+.leaderspage-text h2 {
+font-size: 48px;
+margin-bottom: 25px;
+}
+
+.leaderspage-text h5 {
+font-family: "Lato", sans-serif;
+margin-bottom: 20px;
+}
+
+.leaderspage-text p {
+font-size: 18px;
+}
+
+.leaderspage-img {
+position: absolute;
+top: 0;
+left: -100px;
+width: 300px;
+
+}
+
+@media (max-width: 1425px) {
+    .leaderspage-img {
+        left: -50px;
+        width: 600px;
+    }
+}
+
+@media only screen and (min-width: 992px) and (max-width: 1199px) {
+    .leaderspage-img {
+        left: 0px;
+        width: 480px;
+    }
+}
+@media only screen and (min-width: 768px) and (max-width: 991px) {
+    .leaderspage-img {
+        position: relative;
+        display: block;
+        left: 0;
+        width: auto;
+        margin-top: 50px;
+    }
+}
+
+@media only screen and (max-width: 767px) {
+    .leaderspage-img {
+        position: relative;
+        display: block;
+        left: 0;
+        width: auto;
+        margin-top: 50px;
+    }
+}

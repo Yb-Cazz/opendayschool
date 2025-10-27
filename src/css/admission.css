@@ -1,0 +1,28 @@
+/*---------------------
+Admission Section
+-----------------------*/
+
+.admission-section {
+padding: 50px 0;
+}
+
+.admission-text h2 {
+font-size: 36px;
+margin-bottom: 10px;
+}
+
+.admission-text p {
+margin-bottom: 0;
+}
+
+@media only screen and (min-width: 768px) and (max-width: 991px) {
+    .admission-section {
+        text-align: center;
+    }
+}
+
+@media only screen and (max-width: 767px) {
+    .admission-section {
+        text-align: center;
+    }
+}
